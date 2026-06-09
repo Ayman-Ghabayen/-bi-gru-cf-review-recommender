@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+data/*.csv
+!data/sample_reviews.csv
+results/*.png
+results/*.h5
+*.keras
+.DS_Store
